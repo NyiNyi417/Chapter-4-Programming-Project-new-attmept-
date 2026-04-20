@@ -8,21 +8,58 @@ using namespace std;
 
 int main()
 {
-    double distance{};
-    int weight{};
-    double rate;
-    int DistancePerMile = 500;
-    distance >= 10 && distance <= 3000;
-    weight <= 20;
-    cout << "Please enter distance here: ";
-    cin >> distance;
-    cout << "Please enter weight of container here: ";
-    cin >> weight;
-    cout << "Please enter the rate here: ";
-    cin >> rate;
-    double ShippingCost = distance / DistancePerMile + rate;
 
-    cout << fixed << showpoint << setprecision(2) << "The shipping cost is: " << ShippingCost << endl;
+    {
+        //Menu choices
+        int radius;
+        int width;
+        int base;
+        int height;
+        const int circle_area = 1,
+            rectangle_area = 2,
+            triangle_area = 3,
+            quit_area = 4;
+        double area;
+        int select = 0;
+        cout << "\t\Calculate the area menu\n\n"
+            << "1. Area of a Circle\n"
+            << "2. Area of a rectangle\n"
+            << "3. Area of a Triangle\n"
+            << "4. Quit\n"
+            << "Enter Your Choice Here: ";
+        //Set Output
+        cout << fixed << showpoint << setprecision(2);
+        cin >> select;
+        switch (select) {
+        case 1:
+            cout << "What is the Radius of the circle? ";
+            cin >> radius;
+            select, area = 3.14 * radius;
+            cout << "The area of the circle is: " << area << endl;
+            break;
+        case 2:
+            cout << "What is the width of the rectangle? ";
+            cin >> width;
+            cout << "What is the height of the rectangle? ";
+            cin >> height;
+            select, area = width * height;
+            cout << "The are of the rectangle is: " << area << endl;
+            break;
+        case 3:
+            cout << "What is the base of the triangle? ";
+            cin >> base;
+            cout << "What is the height of the triangle? ";
+            cin >> height;
+            select, area = 0.5 * base * height;
+            cout << "The area of the triangle is: " << area << endl;
+            break;
+        case 4:
+            cout << "Program ending.\n";
+            break;
+
+        }
+
+    }
     return 0;
 }
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
